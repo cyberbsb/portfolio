@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Espaço para foto de perfil">
+  <defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#D7DFEC" stroke-width="1"/></pattern></defs>
+  <rect width="400" height="400" fill="#FBFCFE"/><rect width="400" height="400" fill="url(#g)"/>
+  <circle cx="200" cy="160" r="62" fill="#13203F"/>
+  <path d="M70 380c0-82 58-132 130-132s130 50 130 132z" fill="#13203F"/>
+  <rect x="110" y="330" width="180" height="34" fill="#FFD94A"/>
+  <text x="200" y="354" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#13203F">Troque por sua foto</text>
+</svg>

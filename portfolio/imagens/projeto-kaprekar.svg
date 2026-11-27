@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+  <rect width="600" height="340" fill="#13203F"/>
+  <g font-family="Consolas, 'Courier New', monospace" fill="#8FA2CC" font-size="22">
+    <text x="40" y="60">9531 - 1359 = 8172</text>
+    <text x="40" y="100">8721 - 1278 = 7443</text>
+    <text x="40" y="140">7443 - 3447 = 3996</text>
+  </g>
+  <text x="300" y="270" font-family="Consolas, 'Courier New', monospace" font-size="120" font-weight="700" text-anchor="middle" fill="#FFD94A">6174</text>
+</svg>

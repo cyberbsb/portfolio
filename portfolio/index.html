@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natanael Ribeiro da Cruz | Portfólio</title>
+  <meta name="description" content="Portfólio de Natanael Ribeiro da Cruz, estudante de Análise e Desenvolvimento de Sistemas em busca de uma carreira como desenvolvedor full stack.">
+  <link rel="icon" type="image/svg+xml" href="imagens/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <a class="visually-hidden-focusable skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <nav class="navbar navbar-expand-md sticky-top site-nav" aria-label="Navegação principal">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio">Natanael Ribeiro da Cruz</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stack">Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="conteudo">
+
+    <!-- INÍCIO -->
+    <header id="inicio" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <h1>Natanael Ribeiro da Cruz</h1>
+            <p class="hero-role">Estudante de Análise e Desenvolvimento de Sistemas</p>
+            <p class="hero-text">Estou no segundo semestre de ADS e construo a base para trabalhar como desenvolvedor full stack. Aqui estão meus projetos, as tecnologias que uso e como falar comigo.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a class="btn btn-ink" href="#projetos">Ver projetos</a>
+              <a class="btn btn-outline-ink" href="#contato">Entrar em contato</a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <section class="sheet" aria-labelledby="kaprekar-titulo">
+              <h2 id="kaprekar-titulo" class="h5">Rotina de Kaprekar</h2>
+              <p class="sheet-help">Digite um número de 4 dígitos que não tenha todos os dígitos iguais. A cada passo, ordene os dígitos do maior para o menor, depois do menor para o maior, e subtraia. O resultado sempre chega a 6174.</p>
+
+              <form id="kaprekar-form" class="d-flex gap-2" novalidate>
+                <label for="kaprekar-numero" class="visually-hidden">Número de 4 dígitos</label>
+                <input id="kaprekar-numero" class="form-control" type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" value="3524" autocomplete="off">
+                <button class="btn btn-ink" type="submit">Calcular</button>
+              </form>
+
+              <p id="kaprekar-msg" class="sheet-msg" role="status"></p>
+              <ol id="kaprekar-passos" class="steps" aria-live="polite"></ol>
+            </section>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <h2 class="section-title">Sobre mim</h2>
+        <div class="row g-5 align-items-start">
+          <div class="col-md-4 col-lg-3">
+            <img class="foto" src="imagens/foto-perfil.svg" alt="Foto de perfil de Natanael" width="400" height="400">
+          </div>
+          <div class="col-md-8 col-lg-9">
+            <p class="prose">Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e estou no segundo semestre. Meu objetivo é me tornar desenvolvedor full stack, então estudo tanto a parte visual das páginas quanto a lógica e os bancos de dados por trás delas.</p>
+            <dl class="facts">
+              <div><dt>Curso</dt><dd>Análise e Desenvolvimento de Sistemas (ADS)</dd></div>
+              <div><dt>Semestre atual</dt><dd>Segundo semestre</dd></div>
+              <div><dt>Objetivo</dt><dd>Desenvolvedor full stack</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="section">
+      <div class="container">
+        <h2 class="section-title">Stack atual</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h3 class="stack-group">Linguagens</h3>
+            <ul class="stack-list">
+              <li>Python</li>
+              <li>C</li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h3 class="stack-group">Web</h3>
+            <ul class="stack-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Bootstrap</li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h3 class="stack-group">Banco de dados</h3>
+            <ul class="stack-list">
+              <li>MySQL</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section">
+      <div class="container">
+        <h2 class="section-title">Projetos</h2>
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <article class="projeto">
+              <img src="imagens/projeto-kaprekar.svg" alt="Número 6174 em destaque sobre fundo azul-escuro" width="600" height="340" loading="lazy">
+              <div class="projeto-corpo">
+                <h3>Kaprekar</h3>
+                <p>Estudo da rotina de Kaprekar, a mesma que você pode testar no topo desta página.</p>
+                <a class="btn btn-outline-ink btn-sm" href="https://github.com/cyberbsb/kaprekar" target="_blank" rel="noopener">Ver no GitHub</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="projeto">
+              <img src="imagens/projeto-algoritmos.svg" alt="Fluxograma simples com início, decisão e fim" width="600" height="340" loading="lazy">
+              <div class="projeto-corpo">
+                <h3>Desenvolvimento de algoritmo e pensamento computacional</h3>
+                <p>Exercícios e algoritmos da disciplina, com foco em resolver problemas passo a passo.</p>
+                <a class="btn btn-outline-ink btn-sm" href="https://github.com/cyberbsb/desenvolvimento-de-algoritmo-e-pensamento-computacional" target="_blank" rel="noopener">Ver no GitHub</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="projeto">
+              <img src="imagens/projeto-calculadora.svg" alt="Calculadora com visor e teclado numérico" width="600" height="340" loading="lazy">
+              <div class="projeto-corpo">
+                <h3>Calculadora em C</h3>
+                <p>Calculadora escrita na linguagem C para praticar entrada de dados, operações e estruturas de controle.</p>
+                <a class="btn btn-outline-ink btn-sm" href="https://github.com/cyberbsb/Calculadora-em-C" target="_blank" rel="noopener">Ver no GitHub</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+        <p class="mt-4 mb-0"><a class="link-ink" href="https://github.com/cyberbsb" target="_blank" rel="noopener">Ver todos os repositórios no GitHub</a></p>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <div class="container">
+        <h2 class="section-title">Contato</h2>
+        <p class="prose">Se quiser conversar sobre estágio, projetos ou estudos, escreva por um destes canais.</p>
+        <ul class="contatos">
+          <li>
+            <span class="contato-nome">E-mail</span>
+            <a href="mailto:ribeirodacruznatanael@gmail.com">ribeirodacruznatanael@gmail.com</a>
+          </li>
+          <li>
+            <span class="contato-nome">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/natanael-ribeiro-da-cruz-653260367" target="_blank" rel="noopener">linkedin.com/in/natanael-ribeiro-da-cruz-653260367</a>
+          </li>
+          <li>
+            <span class="contato-nome">GitHub</span>
+            <a href="https://github.com/cyberbsb" target="_blank" rel="noopener">github.com/cyberbsb</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="ano"></span> Natanael Ribeiro da Cruz</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
